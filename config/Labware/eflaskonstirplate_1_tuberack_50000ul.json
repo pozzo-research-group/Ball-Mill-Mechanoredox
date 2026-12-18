@@ -1,0 +1,63 @@
+{
+    "ordering": [
+        [
+            "A1"
+        ]
+    ],
+    "brand": {
+        "brand": "Eflask_on_Stirplate",
+        "brandId": []
+    },
+    "metadata": {
+        "displayName": "Eflask_on_Stirplate 1 Tube Rack with pyrex 50 mL",
+        "displayCategory": "tubeRack",
+        "displayVolumeUnits": "µL",
+        "tags": []
+    },
+    "dimensions": {
+        "xDimension": 128.2,
+        "yDimension": 85.7,
+        "zDimension": 123.5
+    },
+    "wells": {
+        "A1": {
+            "depth": 77,
+            "totalLiquidVolume": 50000,
+            "shape": "circular",
+            "diameter": 16,
+            "x": 41.05,
+            "y": 41.75,
+            "z": 46.5
+        }
+    },
+    "groups": [
+        {
+            "brand": {
+                "brand": "pyrex",
+                "brandId": []
+            },
+            "metadata": {
+                "wellBottomShape": "flat",
+                "displayCategory": "tubeRack"
+            },
+            "wells": [
+                "A1"
+            ]
+        }
+    ],
+    "parameters": {
+        "format": "irregular",
+        "quirks": [],
+        "isTiprack": false,
+        "isMagneticModuleCompatible": false,
+        "loadName": "eflaskonstirplate_1_tuberack_50000ul"
+    },
+    "namespace": "custom_beta",
+    "version": 1,
+    "schemaVersion": 2,
+    "cornerOffsetFromSlot": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+    }
+}

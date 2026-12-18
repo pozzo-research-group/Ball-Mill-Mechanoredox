@@ -1,0 +1,413 @@
+{
+    "ordering": [
+        [
+            "A1",
+            "B1",
+            "C1",
+            "D1"
+        ],
+        [
+            "A2",
+            "B2",
+            "C2",
+            "D2"
+        ],
+        [
+            "A3",
+            "B3",
+            "C3",
+            "D3"
+        ],
+        [
+            "A4",
+            "B4",
+            "C4",
+            "D4"
+        ],
+        [
+            "A5",
+            "B5",
+            "C5",
+            "D5"
+        ],
+        [
+            "A6",
+            "B6",
+            "C6",
+            "D6"
+        ],
+        [
+            "A7",
+            "B7",
+            "C7",
+            "D7"
+        ],
+        [
+            "A8",
+            "B8",
+            "C8",
+            "D8"
+        ]
+    ],
+    "brand": {
+        "brand": "new holder test13",
+        "brandId": []
+    },
+    "metadata": {
+        "displayName": "New Holder Test13 32 Well Plate 1500 µL",
+        "displayCategory": "wellPlate",
+        "displayVolumeUnits": "µL",
+        "tags": []
+    },
+    "dimensions": {
+        "xDimension": 127.76,
+        "yDimension": 85.48,
+        "zDimension": 50
+    },
+    "wells": {
+        "A1": {
+            "depth": 38,
+            "totalLiquidVolume": 1500,
+            "shape": "circular",
+            "diameter": 1.11,
+            "x": 17.7,
+            "y": 69.68,
+            "z": 12
+        },
+        "B1": {
+            "depth": 38,
+            "totalLiquidVolume": 1500,
+            "shape": "circular",
+            "diameter": 1.11,
+            "x": 17.7,
+            "y": 50.98,
+            "z": 12
+        },
+        "C1": {
+            "depth": 38,
+            "totalLiquidVolume": 1500,
+            "shape": "circular",
+            "diameter": 1.11,
+            "x": 17.7,
+            "y": 32.28,
+            "z": 12
+        },
+        "D1": {
+            "depth": 38,
+            "totalLiquidVolume": 1500,
+            "shape": "circular",
+            "diameter": 1.11,
+            "x": 17.7,
+            "y": 13.58,
+            "z": 12
+        },
+        "A2": {
+            "depth": 38,
+            "totalLiquidVolume": 1500,
+            "shape": "circular",
+            "diameter": 1.11,
+            "x": 31.86,
+            "y": 69.68,
+            "z": 12
+        },
+        "B2": {
+            "depth": 38,
+            "totalLiquidVolume": 1500,
+            "shape": "circular",
+            "diameter": 1.11,
+            "x": 31.86,
+            "y": 50.98,
+            "z": 12
+        },
+        "C2": {
+            "depth": 38,
+            "totalLiquidVolume": 1500,
+            "shape": "circular",
+            "diameter": 1.11,
+            "x": 31.86,
+            "y": 32.28,
+            "z": 12
+        },
+        "D2": {
+            "depth": 38,
+            "totalLiquidVolume": 1500,
+            "shape": "circular",
+            "diameter": 1.11,
+            "x": 31.86,
+            "y": 13.58,
+            "z": 12
+        },
+        "A3": {
+            "depth": 38,
+            "totalLiquidVolume": 1500,
+            "shape": "circular",
+            "diameter": 1.11,
+            "x": 46.02,
+            "y": 69.68,
+            "z": 12
+        },
+        "B3": {
+            "depth": 38,
+            "totalLiquidVolume": 1500,
+            "shape": "circular",
+            "diameter": 1.11,
+            "x": 46.02,
+            "y": 50.98,
+            "z": 12
+        },
+        "C3": {
+            "depth": 38,
+            "totalLiquidVolume": 1500,
+            "shape": "circular",
+            "diameter": 1.11,
+            "x": 46.02,
+            "y": 32.28,
+            "z": 12
+        },
+        "D3": {
+            "depth": 38,
+            "totalLiquidVolume": 1500,
+            "shape": "circular",
+            "diameter": 1.11,
+            "x": 46.02,
+            "y": 13.58,
+            "z": 12
+        },
+        "A4": {
+            "depth": 38,
+            "totalLiquidVolume": 1500,
+            "shape": "circular",
+            "diameter": 1.11,
+            "x": 60.18,
+            "y": 69.68,
+            "z": 12
+        },
+        "B4": {
+            "depth": 38,
+            "totalLiquidVolume": 1500,
+            "shape": "circular",
+            "diameter": 1.11,
+            "x": 60.18,
+            "y": 50.98,
+            "z": 12
+        },
+        "C4": {
+            "depth": 38,
+            "totalLiquidVolume": 1500,
+            "shape": "circular",
+            "diameter": 1.11,
+            "x": 60.18,
+            "y": 32.28,
+            "z": 12
+        },
+        "D4": {
+            "depth": 38,
+            "totalLiquidVolume": 1500,
+            "shape": "circular",
+            "diameter": 1.11,
+            "x": 60.18,
+            "y": 13.58,
+            "z": 12
+        },
+        "A5": {
+            "depth": 38,
+            "totalLiquidVolume": 1500,
+            "shape": "circular",
+            "diameter": 1.11,
+            "x": 74.34,
+            "y": 69.68,
+            "z": 12
+        },
+        "B5": {
+            "depth": 38,
+            "totalLiquidVolume": 1500,
+            "shape": "circular",
+            "diameter": 1.11,
+            "x": 74.34,
+            "y": 50.98,
+            "z": 12
+        },
+        "C5": {
+            "depth": 38,
+            "totalLiquidVolume": 1500,
+            "shape": "circular",
+            "diameter": 1.11,
+            "x": 74.34,
+            "y": 32.28,
+            "z": 12
+        },
+        "D5": {
+            "depth": 38,
+            "totalLiquidVolume": 1500,
+            "shape": "circular",
+            "diameter": 1.11,
+            "x": 74.34,
+            "y": 13.58,
+            "z": 12
+        },
+        "A6": {
+            "depth": 38,
+            "totalLiquidVolume": 1500,
+            "shape": "circular",
+            "diameter": 1.11,
+            "x": 88.5,
+            "y": 69.68,
+            "z": 12
+        },
+        "B6": {
+            "depth": 38,
+            "totalLiquidVolume": 1500,
+            "shape": "circular",
+            "diameter": 1.11,
+            "x": 88.5,
+            "y": 50.98,
+            "z": 12
+        },
+        "C6": {
+            "depth": 38,
+            "totalLiquidVolume": 1500,
+            "shape": "circular",
+            "diameter": 1.11,
+            "x": 88.5,
+            "y": 32.28,
+            "z": 12
+        },
+        "D6": {
+            "depth": 38,
+            "totalLiquidVolume": 1500,
+            "shape": "circular",
+            "diameter": 1.11,
+            "x": 88.5,
+            "y": 13.58,
+            "z": 12
+        },
+        "A7": {
+            "depth": 38,
+            "totalLiquidVolume": 1500,
+            "shape": "circular",
+            "diameter": 1.11,
+            "x": 102.66,
+            "y": 69.68,
+            "z": 12
+        },
+        "B7": {
+            "depth": 38,
+            "totalLiquidVolume": 1500,
+            "shape": "circular",
+            "diameter": 1.11,
+            "x": 102.66,
+            "y": 50.98,
+            "z": 12
+        },
+        "C7": {
+            "depth": 38,
+            "totalLiquidVolume": 1500,
+            "shape": "circular",
+            "diameter": 1.11,
+            "x": 102.66,
+            "y": 32.28,
+            "z": 12
+        },
+        "D7": {
+            "depth": 38,
+            "totalLiquidVolume": 1500,
+            "shape": "circular",
+            "diameter": 1.11,
+            "x": 102.66,
+            "y": 13.58,
+            "z": 12
+        },
+        "A8": {
+            "depth": 38,
+            "totalLiquidVolume": 1500,
+            "shape": "circular",
+            "diameter": 1.11,
+            "x": 116.82,
+            "y": 69.68,
+            "z": 12
+        },
+        "B8": {
+            "depth": 38,
+            "totalLiquidVolume": 1500,
+            "shape": "circular",
+            "diameter": 1.11,
+            "x": 116.82,
+            "y": 50.98,
+            "z": 12
+        },
+        "C8": {
+            "depth": 38,
+            "totalLiquidVolume": 1500,
+            "shape": "circular",
+            "diameter": 1.11,
+            "x": 116.82,
+            "y": 32.28,
+            "z": 12
+        },
+        "D8": {
+            "depth": 38,
+            "totalLiquidVolume": 1500,
+            "shape": "circular",
+            "diameter": 1.11,
+            "x": 116.82,
+            "y": 13.58,
+            "z": 12
+        }
+    },
+    "groups": [
+        {
+            "metadata": {
+                "wellBottomShape": "flat"
+            },
+            "wells": [
+                "A1",
+                "B1",
+                "C1",
+                "D1",
+                "A2",
+                "B2",
+                "C2",
+                "D2",
+                "A3",
+                "B3",
+                "C3",
+                "D3",
+                "A4",
+                "B4",
+                "C4",
+                "D4",
+                "A5",
+                "B5",
+                "C5",
+                "D5",
+                "A6",
+                "B6",
+                "C6",
+                "D6",
+                "A7",
+                "B7",
+                "C7",
+                "D7",
+                "A8",
+                "B8",
+                "C8",
+                "D8"
+            ]
+        }
+    ],
+    "parameters": {
+        "format": "irregular",
+        "quirks": [],
+        "isTiprack": false,
+        "isMagneticModuleCompatible": false,
+        "loadName": "newholdertest13_32_wellplate_1500ul"
+    },
+    "namespace": "custom_beta",
+    "version": 1,
+    "schemaVersion": 2,
+    "cornerOffsetFromSlot": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+    }
+}

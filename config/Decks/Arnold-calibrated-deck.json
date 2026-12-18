@@ -1,0 +1,52 @@
+{
+    "deck_type": "Lab Automation Deck",
+    "deck_slots": {
+        "total": 6,
+        "type": "SLAS Standard Labware"
+    },
+    "slots": { 
+                "0": {
+                    "offset": [11.9, 8.3],
+                    "has_labware": false,
+                    "labware": null
+                },
+             
+                "1": {
+                    "offset": [152.2, 8.3],
+                    "has_labware": false,
+                    "labware": null
+                },
+             
+                "2": {
+                    "offset": [12.1, 105.3],
+                    "has_labware": false,
+                    "labware": null
+                },
+             
+                "3": {
+                    "offset": [152.2, 105.3],
+                    "has_labware": false,
+                    "labware": null
+                },
+             
+                "4": {
+                    "offset": [12.3, 202.2],
+                    "has_labware": false,
+                    "labware": null
+                },
+             
+                "5": {
+                    "offset": [152.2, 201.9],
+                    "has_labware": false,
+                    "labware": null
+                }
+             
+             },
+    "offset_from": {
+        "corner": "bottom_left"
+    },
+    "material": {
+        "plate": "Aluminum",
+        "mask": "Delrin"
+    }
+}

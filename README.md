@@ -61,7 +61,7 @@ Pozzo Research Group (Dr. Lilo Pozzo), Golder Research Group (Dr. Matthew Golder
 
 ## Maintainer
 
-Chris Gould ([@<Clgould99>](https://github.com/<Clgould99>>)). Report problems via [GitHub Issues](https://github.com/pozzo-research-group/<Ball-Mill-Mechanoredox>/issues).
+Chris Gould ([Clgould99](https://github.com/Clgould99)). Report problems via [GitHub Issues](https://github.com/pozzo-research-group/Ball-Mill-Mechanoredox/issues).
 
 ## Citation
 

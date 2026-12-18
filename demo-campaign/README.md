@@ -25,6 +25,7 @@ Row 4: 270 uL nBA x3 and 270 uL TFEA x3.
 
 **Results**
 - 22 of 30 reactions visually polymerized (73%). Failures are attributed to a compromised seal and the need for longer processing time.
+
 | Vial | % TFEA | Conversion (%) |
 | --- | --- | --- |
 | TFEA only | 100 | 91.92 |
@@ -37,6 +38,7 @@ Row 4: 270 uL nBA x3 and 270 uL TFEA x3.
 | 7 | 22 | 96.43 |
 | 8 | 11 | 99.64 |
 | nBA only | 0 | 99.32 |
+
 - H-NMR conversion was 91-99.6% across the reactions that polymerized.
 - PNP dispensing: 0.49% error (accuracy), 7.32% error (precision), N = 8, target 0.10-0.20 g.
 - Smallest dispensable volume with the 10 cc syringe tool: 13.91 +/- 2.25 uL. Dye dilution test at 0.27 mL target volume: 3.73% error.
